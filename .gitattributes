@@ -1,0 +1,3 @@
+# Forecast files and proofs must stay byte-identical (OpenTimestamps)
+forecasts/** -text
+*.ots binary
